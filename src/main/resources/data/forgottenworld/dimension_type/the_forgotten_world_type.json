@@ -1,0 +1,19 @@
+{
+  "ultrawarm": false,
+  "natural": false,
+  "coordinate_scale": 0.00001,
+  "ambient_light": 0.5,
+  "has_skylight": true,
+  "has_ceiling": false,
+  "infiniburn": "#minecraft:infiniburn_overworld",
+  "logical_height" : 5,
+  "has_raids" : false,
+  "respawn_anchor_works": true,
+  "bed_works" : true,
+  "piglin_safe" : true,
+  "height": 256,
+  "min_y": -64,
+  "effects": "forgottenworld:the_forgotten_world",
+  "monster_spawn_block_light_limit": 15,
+  "monster_spawn_light_level": 15
+}

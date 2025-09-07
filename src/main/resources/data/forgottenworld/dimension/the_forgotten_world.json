@@ -1,0 +1,12 @@
+{
+  "generator": {
+    "type": "minecraft:noise",
+    "seed": 7156920344,
+    "settings": "",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:desert"
+    }
+  },
+  "type": "forgottenworld:the_forgotten_world_type"
+}
